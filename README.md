@@ -2,6 +2,8 @@
 
 # Quest Z
 
+Desenvolvido por **baziels**.
+
 Ferramenta independente para as missões paralelas offline de **Dragon Ball Xenoverse 1**. Ajusta os requisitos de rank e as recompensas durante a sessão. A prévia compacta mostra uma linha por traje para deixar espaço para as técnicas.
 
 ## Como usar

@@ -244,7 +244,7 @@ def main():
         9,
         MUTED,
     ).pack(side="left", pady=(12, 0))
-    label(body, "v1.0.0", 9, MUTED).pack(side="right", pady=(12, 0))
+    label(body, "baziels   •   v1.0.0", 10, GOLD, bold=True).pack(side="right", pady=(12, 0))
     app.protocol(
         "WM_DELETE_WINDOW",
         lambda: (
