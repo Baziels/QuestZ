@@ -4,7 +4,11 @@
 
 Desenvolvido por **baziels**.
 
-Ferramenta independente para as missões paralelas offline de **Dragon Ball Xenoverse 1**. Ajusta os requisitos de rank e as recompensas durante a sessão. A prévia compacta mostra uma linha por traje para deixar espaço para as técnicas.
+Ferramenta independente para as missões paralelas offline de **Dragon Ball Xenoverse 1**.
+
+**No modo Completo, basta vencer a missão paralela normalmente para ganhar Rank Z e todos os itens, sem cumprir requisitos especiais.** Isso inclui os trajes completos e as técnicas da missão. Você pode vencer sem ativar a luta extra ou bater uma meta de tempo opcional.
+
+A prévia compacta mostra uma linha por traje para deixar espaço para as técnicas.
 
 ## Como usar
 
@@ -13,14 +17,14 @@ Ferramenta independente para as missões paralelas offline de **Dragon Ball Xeno
 3. Escolha **Completo** e clique em **Aplicar modo** fora de combate. Se o jogo estiver fechado, o aplicativo solicita a abertura pela Steam.
 4. Aguarde a confirmação em verde. Entre nas missões paralelas offline. Se a lista já estava aberta, saia e entre de novo.
 
-| Modo | Rank Z facilitado | Trajes | Prévia |
+| Modo | Rank Z ao vencer | Trajes | Prévia |
 | --- | --- | --- | --- |
 | Completo | Sim | Todas as peças | Uma linha por traje |
 | Detalhado | Sim | Todas as peças | Uma linha por peça |
 | Clássico | Sim | Sorteio original de peças | Original |
 | Só chances | Original | Sorteio original de peças | Original |
 
-Os quatro modos ajustam para 100% as chances das entradas de itens e técnicas identificadas. **Só chances** preserva as condições originais. Os demais modos também removem condições na tabela de recompensas. É preciso concluir a missão. Eventos especiais e regras específicas de roteiro podem continuar valendo.
+No modo **Só chances**, a probabilidade de receber cada recompensa identificada sobe para 100%, mas você ainda precisa cumprir as condições originais para liberá-la.
 
 ## Sessão e progresso
 
