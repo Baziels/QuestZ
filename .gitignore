@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.spec
+build/
+dist/
+.venv/
+*.cpk
+*.sav
+*.exe
+*.zip

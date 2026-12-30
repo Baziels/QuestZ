@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180">
+<rect width="900" height="180" rx="14" fill="#192436"/>
+<defs><pattern id="stripe" width="20" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(37)"><path d="M1 0V30" stroke="#2c3b50" stroke-width="3"/></pattern></defs>
+<path d="M550 0H880V180H410Z" fill="url(#stripe)"/>
+<path d="M664 0H894L860 51 680 138H810L780 180H552L585 133 761 46H632Z" fill="#ffb537"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="bold"><text x="35" y="40" fill="#ffb537" font-size="15" letter-spacing="2">XENOVERSE 1   /   MISSÕES PARALELAS</text>
+<text x="29" y="112" font-size="74" fill="white" font-style="italic" font-weight="900">QUEST Z</text>
+<text x="35" y="151" font-size="17" fill="#bbcadd">Windows   •   Jogo 1.08   •   Uso offline</text></g></svg>
